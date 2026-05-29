@@ -1,0 +1,29 @@
+﻿User: I need to find the shortest path in a weighted graph.
+
+Bot: 
+≡ƒæï Hey! IΓÇÖve analyzed your problem:
+
+≡ƒô¥ **Problem:** "I need to find the shortest path in a weighted graph."
+
+≡ƒÄ» **Suggested Algorithm:** Dijkstra Algorithm
+
+≡ƒÆí **Why this algorithm?**  
+Efficient for shortest path in weighted graphs without negative weights.
+
+ΓÅ▒ **Time Complexity:** O((V + E) log V)  
+≡ƒÆ╛ **Space Complexity:** O(V)
+
+Γ£¿ This algorithm fits well because it efficiently solves the given problem optimally.
+
+If you'd like, I can:
+ΓÇó Explain how Dijkstra Algorithm works step-by-step  
+ΓÇó Provide pseudocode  
+ΓÇó Generate Python implementation  
+ΓÇó Compare it with other algorithms  
+
+Just tell me what youΓÇÖd like next! ≡ƒÜÇ
+
+
+User: Can you provide the python code for it?
+
+Bot: ΓÜá∩╕Å Gemini Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
